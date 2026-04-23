@@ -1,6 +1,4 @@
-# 🔍 Lost & Found Item Management System
-> MERN Stack | AI308B — MSE-2 Project
-
+# Lost & Found Item Management System
 A full-stack web application for managing lost and found items on a college campus. Built with **MongoDB, Express, React (JSX), and Node.js**.
 
 ---
@@ -45,7 +43,7 @@ lost-found-app/
 
 ---
 
-## ⚙️ API Endpoints
+## API Endpoints
 
 ### Auth Routes
 | Method | Endpoint | Description | Auth |
